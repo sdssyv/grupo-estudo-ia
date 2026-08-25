@@ -15,8 +15,5 @@ Um grupo que usa Ollama local + um harness de ferramentas 100% privado e gratuit
 - Construção de fluxos de IA com harness próprio
 - Documentação aberta do que funciona
 
-## Por que importa
-Mostra aprendizado contínuo, trabalho em comunidade e domínio de IA de código aberto — tudo que a vaga valoriza.
-
 ---
 Feito por [@sdssyv](https://github.com/sdssyv)
